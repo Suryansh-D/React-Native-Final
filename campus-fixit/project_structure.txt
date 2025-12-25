@@ -1,0 +1,38 @@
+campus-fixit/
+├── backend/
+│   ├── config/
+│   │   └── db.js
+│   ├── middleware/
+│   │   ├── auth.js
+│   │   └── upload.js
+│   ├── models/
+│   │   ├── User.js
+│   │   └── Issue.js
+│   ├── routes/
+│   │   ├── auth.js
+│   │   └── issues.js
+│   ├── uploads/
+│   ├── .env.example
+│   ├── package.json
+│   └── server.js
+├── frontend/
+│   ├── assets/
+│   ├── components/
+│   │   ├── IssueCard.js
+│   │   └── FilterBar.js
+│   ├── context/
+│   │   └── AuthContext.js
+│   ├── screens/
+│   │   ├── LoginScreen.js
+│   │   ├── RegisterScreen.js
+│   │   ├── HomeScreen.js
+│   │   ├── CreateIssueScreen.js
+│   │   └── IssueDetailScreen.js
+│   ├── services/
+│   │   └── api.js
+│   ├── .env.example
+│   ├── App.js
+│   ├── app.json
+│   └── package.json
+├── README.md
+└── API_DOCUMENTATION.md
